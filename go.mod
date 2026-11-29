@@ -6,7 +6,7 @@ require (
 	github.com/DataDog/datadog-go/v5 v5.7.1
 	github.com/golang/protobuf v1.5.4
 	github.com/hashicorp/go-immutable-radix/v2 v2.1.0
-	github.com/pascaldekloe/goe v0.1.1
+	github.com/pascaldekloe/goe v0.2.0
 	github.com/prometheus/client_golang v1.23.0
 	github.com/prometheus/client_model v0.6.2
 	github.com/prometheus/common v0.65.0
